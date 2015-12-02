@@ -1,3 +1,3 @@
-(raah)Welcome to the TuulariApi wiki!
+Welcome to the TuulariApi wiki!
 
-[Tietokannan Luontiskripti] [Tietokannan luontiskripti]
+[Tietokannan Luontiskripti] (Tietokannan luontiskripti)
